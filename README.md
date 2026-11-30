@@ -1,6 +1,6 @@
 <!--
 嗯哼? 被抓住了~ / Oho? You caught me~
-如果要借鉴的话请遵守LICENSE哦~ / If you want to take inspiration, please respect the LICENSE~
+如果要借鉴 𝟎𝒘𝒐 的 Profile README 的话请注意 LICENSE 哦~ / If you want to take 𝟎𝒘𝒐's Profile README inspiration, please respect the LICENSE~
 -->
 
 <p align="center">
@@ -66,7 +66,7 @@
 
 [![「𝐀𝐟𝐝𝐢𝐚𝐧 𝐒𝐩𝐨𝐧𝐬𝐨𝐫𝐬」](https://github.com/Sn0wo2/Sn0wo2/raw/refs/heads/out/sponsor/afdian-sponsor.svg)](https://afdian.com/a/Me0wo)
 
-## 「𝐂𝐨𝐧𝐧𝐞𝐜𝐭 𝐖𝐢𝐭𝐡 𝐌𝐞」」
+## 「𝐂𝐨𝐧𝐧𝐞𝐜𝐭 𝐖𝐢𝐭𝐡 𝐌𝐞」
 
 <p>
   <a href="mailto:public@me0wo.cc"><picture>
@@ -81,9 +81,9 @@
 </p>
 
 > [!TIP]
-> 我正在寻找一份合适的后端工作，如果你认为我合适，欢迎联系喵~
+> 我正在寻找一份合适的工作，如果你认为我的技术栈合适，欢迎联系喵~
 >
-> 𝘐'𝘮 𝘤𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘰𝘰𝘬𝘪𝘯𝘨 𝘧𝘰𝘳 𝘢 𝘣𝘢𝘤𝘬𝘦𝘯𝘥 𝘱𝘰𝘴𝘪𝘵𝘪𝘰𝘯. 𝘐𝘧 𝘺𝘰𝘶 𝘵𝘩𝘪𝘯𝘬 𝘐'𝘮 𝘢 𝘨𝘰𝘰𝘥 𝘧𝘪𝘵, 𝘧𝘦𝘦𝘭 𝘧𝘳𝘦𝘦 𝘵𝘰 𝘳𝘦𝘢𝘤𝘩 𝘰𝘶𝘵!
+> 𝘐'𝘮 𝘤𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘰𝘰𝘬𝘪𝘯𝘨 𝘧𝘰𝘳 𝘢 𝘴𝘶𝘪𝘵𝘢𝘣𝘭𝘦 𝘫𝘰𝘣 𝘰𝘱𝘱𝘰𝘳𝘵𝘶𝘯𝘪𝘵𝘺. 𝘐𝘧 𝘺𝘰𝘶 𝘵𝘩𝘪𝘯𝘬 𝘮𝘺 𝘵𝘦𝘤𝘩 𝘴𝘵𝘢𝘤𝘬 𝘪𝘴 𝘢 𝘨𝘰𝘰𝘥 𝘧𝘪𝘵, 𝘧𝘦𝘦𝘭 𝘧𝘳𝘦𝘦 𝘵𝘰 𝘳𝘦𝘢𝘤𝘩 𝘰𝘶𝘵~
 
 ---
 
