@@ -77,7 +77,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Job-job%40me0wo.cc-18756F?style=for-the-badge&labelColor=242422" />
     <img alt="Job inquiries: job@me0wo.cc" src="https://img.shields.io/badge/Job-job%40me0wo.cc-18756F?style=for-the-badge&labelColor=292929" />
   </picture></a>
-  <br/><sub>𝑵𝒐 𝒔𝒑𝒂𝒎 𝒑𝒍𝒆𝒂𝒔𝒆~</sub>
+  <br/><sub>𝑁𝑜 𝑆𝑝𝑎𝑚 𝑃𝑙𝑒𝑎𝑠𝑒~</sub>
 </p>
 
 > [!TIP]
@@ -94,5 +94,5 @@
   </picture>
 </p>
 <p align="right">
-  <a href="https://github.com/Sn0wo2/teal-ink-design"><sub>𝙄𝙣𝙨𝙥𝙞𝙧𝙚𝙙 𝙗𝙮</sub> <img src="https://raw.githubusercontent.com/Sn0wo2/teal-ink-design/main/examples/showcase/public/brand/logo-horizontal-en.svg" alt="teal-ink" width="90" align="middle" /></a>
+  <a href="https://github.com/Sn0wo2/teal-ink-design"><sub>𝘿𝙚𝙨𝙞𝙜𝙣𝙚𝙙 𝙗𝙮</sub> <img src="https://raw.githubusercontent.com/Sn0wo2/teal-ink/main/examples/showcase/public/brand/logo-horizontal-en.svg" alt="teal-ink" width="90" align="middle" /></a>
 </p>
