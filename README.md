@@ -62,6 +62,8 @@
 - **𝕺𝖕𝖊𝖓𝕻𝕲𝕻**: [2BE7 6999 6799 CF48 F4AC AA84 **6262 D233 3333 3333**](https://github.com/Sn0wo2.gpg)
 - **𝕺𝖕𝖊𝖓𝕾𝕾𝕳**: [`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILxyo/9DtVNl0DHREKELXD6EJCvnzh/ezUYuipPMe0wo`](https://github.com/Sn0wo2.keys)
 
+  > I'm trying to migrate to [PQC](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
+
 ## 「𝐓𝐢𝐦𝐞 𝐒𝐚𝐯𝐞𝐝? 𝐁𝐮𝐲 𝐌𝐞 𝐚 ☕~」
 
 [![「𝐀𝐟𝐝𝐢𝐚𝐧 𝐒𝐩𝐨𝐧𝐬𝐨𝐫𝐬」](https://github.com/Sn0wo2/Sn0wo2/raw/refs/heads/out/sponsor/afdian-sponsor.svg)](https://afdian.com/a/Me0wo)
