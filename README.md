@@ -59,7 +59,7 @@
 
 ## 「𝐊𝐞𝐲𝐬」
 
-- **𝕺𝖕𝖊𝖓𝕻𝕲𝕻**: [2BE7 6999 6799 CF48 F4AC AA84 **6262 D233 3333 3333**](https://github.com/Sn0wo2.gpg)
+- **𝕺𝖕𝖊𝖓𝕻𝕲𝕻**: [<code>2BE7 6999 6799 CF48 F4AC AA84 <b>6262 D233 3333 3333</b></code>](https://github.com/Sn0wo2.gpg)
 - **𝕺𝖕𝖊𝖓𝕾𝕾𝕳**: [`SHA256:Me0wo23o90QEscVx3CBfeD05ozF3lu8dNNNT5gn/mnY`](https://github.com/Sn0wo2.keys)
 
 > I'm migrating away from OpenPGP to OpenSSH and [PQC](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
