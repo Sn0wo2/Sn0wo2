@@ -60,9 +60,9 @@
 ## 「𝐊𝐞𝐲𝐬」
 
 - **𝕺𝖕𝖊𝖓𝕻𝕲𝕻**: [2BE7 6999 6799 CF48 F4AC AA84 **6262 D233 3333 3333**](https://github.com/Sn0wo2.gpg)
-- **𝕺𝖕𝖊𝖓𝕾𝕾𝕳**: [`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILxyo/9DtVNl0DHREKELXD6EJCvnzh/ezUYuipPMe0wo`](https://github.com/Sn0wo2.keys)
+- **𝕺𝖕𝖊𝖓𝕾𝕾𝕳**: [`SHA256:Me0wo23o90QEscVx3CBfeD05ozF3lu8dNNNT5gn/mnY`](https://github.com/Sn0wo2.keys)
 
-  > I'm trying to migrate to [PQC](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
+> I'm migrating away from OpenPGP to OpenSSH and [PQC](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
 
 ## 「𝐓𝐢𝐦𝐞 𝐒𝐚𝐯𝐞𝐝? 𝐁𝐮𝐲 𝐌𝐞 𝐚 ☕~」
 
