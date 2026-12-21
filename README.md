@@ -11,7 +11,9 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=39C5BB&center=true&vCenter=true&repeat=false&random=true&width=435&lines=%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%A8%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%85" alt="Ciallo～(∠・ω&lt; )⌒★" />
+  <picture>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=39C5BB&center=true&vCenter=true&repeat=false&random=true&width=435&lines=%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%A8%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%85" alt="Ciallo～(∠・ω&lt; )⌒★" />
+  </picture>
 </h1>
 
 <p align="center">
@@ -30,7 +32,9 @@
 </p>
 
 <p align="center">
-  <img alt="「𝐏𝐫𝐨𝐟𝐢𝐥𝐞 𝐕𝐢𝐞𝐰𝐬 · 𝐒𝐧𝟎𝐰𝐨𝟐」" src="https://count.getloli.com/@Sn0wo2?name=Sn0wo2&theme=rule34&padding=5&offset=0&align=center&scale=1.5&pixelated=0&darkmode=auto" width="256" />
+  <picture>
+    <img alt="「𝐏𝐫𝐨𝐟𝐢𝐥𝐞 𝐕𝐢𝐞𝐰𝐬 · 𝐒𝐧𝟎𝐰𝐨𝟐」" src="https://count.getloli.com/@Sn0wo2?name=Sn0wo2&theme=rule34&padding=5&offset=0&align=center&scale=1.5&pixelated=0&darkmode=auto" width="256" />
+  </picture>
 </p>
 
 ---
@@ -48,7 +52,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sn0wo2/Sn0wo2/refs/heads/out/github-stats/top-langs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sn0wo2/Sn0wo2/refs/heads/out/github-stats/top-langs-light.svg" />
-  <img alt="「𝐌𝐨𝐬𝐭 𝐔𝐬𝐞𝐝 𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬」」" src="https://raw.githubusercontent.com/Sn0wo2/Sn0wo2/refs/heads/out/github-stats/top-langs-light.svg" width="50%" />
+  <img alt="「𝐌𝐨𝐬𝐭 𝐔𝐬𝐞𝐝 𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬」" src="https://raw.githubusercontent.com/Sn0wo2/Sn0wo2/refs/heads/out/github-stats/top-langs-light.svg" width="50%" />
 </picture>
 
 <picture>
