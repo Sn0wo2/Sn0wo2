@@ -1,3 +1,4 @@
+
 <!--
 嗯哼? 被抓住了~ / Oho? You caught me~
 如果要借鉴 𝟎𝒘𝒐 的 Profile README 的话请注意 LICENSE 哦~ / If you want to take 𝟎𝒘𝒐's Profile README inspiration, please respect the LICENSE~
@@ -5,29 +6,29 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:242422,50:141413,100:3F6E69&section=header" />
-    <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:F5F4ED,50:E8E6DC,100:8A9A78&section=header" />
+    <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=80&color=39C5BB&section=header" />
   </picture>
 </p>
 
 <h1 align="center">
   <picture>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=39C5BB&center=true&vCenter=true&repeat=false&random=true&width=435&lines=%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%A8%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%85" alt="Ciallo～(∠・ω&lt; )⌒★" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=39C5BB&center=true&vCenter=true&repeat=false&random=true&width=435&lines=%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%A8%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%85" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=18756F&center=true&vCenter=true&repeat=false&random=true&width=435&lines=%F0%9D%90%82%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%A8%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%85" alt="Ciallo～(∠・ω&lt; )⌒★" />
   </picture>
 </h1>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/你可以这么称呼我:-𝟎𝒘𝒐-18756F?style=flat-square&labelColor=242422">
-    <img alt="You can call me 𝟎𝒘𝒐" src="https://img.shields.io/badge/你可以这么称呼我:-𝟎𝒘𝒐-18756F?style=flat-square&labelColor=292929" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/你可以这么称呼我:-𝟎𝒘𝒐-087F77?style=flat-square&labelColor=242422" />
+    <img alt="You can call me 𝟎𝒘𝒐" src="https://img.shields.io/badge/你可以这么称呼我:-𝟎𝒘𝒐-087F77?style=flat-square&labelColor=292929" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/也可以是-可爱𝟎𝒘𝒐-536747?style=flat-square&labelColor=242422">
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/也可以是-可爱𝟎𝒘𝒐-536747?style=flat-square&labelColor=242422" />
     <img alt="Also known as Kawaii 𝟎𝒘𝒐" src="https://img.shields.io/badge/也可以是-可爱𝟎𝒘𝒐-536747?style=flat-square&labelColor=292929" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/还可以是-可爱𝟎𝒘𝒐喵~-3F6E69?style=flat-square&labelColor=242422">
-    <img alt="Or even Kawaii 𝟎𝒘𝒐-chan~" src="https://img.shields.io/badge/还可以是-可爱𝟎𝒘𝒐喵~-3F6E69?style=flat-square&labelColor=292929" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/还可以是-可爱𝟎𝒘𝒐喵~-18756F?style=flat-square&labelColor=242422" />
+    <img alt="Or even Kawaii 𝟎𝒘𝒐-chan~" src="https://img.shields.io/badge/还可以是-可爱𝟎𝒘𝒐喵~-18756F?style=flat-square&labelColor=292929" />
   </picture>
 </p>
 
@@ -70,18 +71,20 @@
 
 ## 「𝐓𝐢𝐦𝐞 𝐒𝐚𝐯𝐞𝐝? 𝐁𝐮𝐲 𝐌𝐞 𝐚 ☕~」
 
-[![「𝐀𝐟𝐝𝐢𝐚𝐧 𝐒𝐩𝐨𝐧𝐬𝐨𝐫𝐬」](https://github.com/Sn0wo2/Sn0wo2/raw/refs/heads/out/sponsor/afdian-sponsor.svg)](https://afdian.com/a/Me0wo)
+<a href="https://afdian.com/a/Me0wo"><picture>
+  <img alt="「𝐀𝐟𝐝𝐢𝐚𝐧 𝐒𝐩𝐨𝐧𝐬𝐨𝐫𝐬」" src="https://github.com/Sn0wo2/Sn0wo2/raw/refs/heads/out/sponsor/afdian-sponsor.svg" />
+</picture></a>
 
 ## 「𝐂𝐨𝐧𝐧𝐞𝐜𝐭 𝐖𝐢𝐭𝐡 𝐌𝐞」
 
 <p>
   <a href="mailto:public@me0wo.cc"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-public%40me0wo.cc-536747?style=for-the-badge&labelColor=242422" />
-    <img alt="Email: public@me0wo.cc" src="https://img.shields.io/badge/Email-public%40me0wo.cc-536747?style=for-the-badge&labelColor=292929" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-public%40me0wo.cc-3F3F39?style=for-the-badge&labelColor=242422" />
+    <img alt="Email: public@me0wo.cc" src="https://img.shields.io/badge/Email-public%40me0wo.cc-6F6E68?style=for-the-badge&labelColor=292929" />
   </picture></a>
   <a href="mailto:job@me0wo.cc"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Job-job%40me0wo.cc-18756F?style=for-the-badge&labelColor=242422" />
-    <img alt="Job inquiries: job@me0wo.cc" src="https://img.shields.io/badge/Job-job%40me0wo.cc-18756F?style=for-the-badge&labelColor=292929" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Job-job%40me0wo.cc-087F77?style=for-the-badge&labelColor=242422" />
+    <img alt="Job inquiries: job@me0wo.cc" src="https://img.shields.io/badge/Job-job%40me0wo.cc-087F77?style=for-the-badge&labelColor=292929" />
   </picture></a>
   <br/><sub>𝑁𝑜 𝑆𝑝𝑎𝑚 𝑃𝑙𝑒𝑎𝑠𝑒~</sub>
 </p>
@@ -95,10 +98,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:3F6E69,50:141413,100:242422&section=footer" />
-    <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:8A9A78,50:E8E6DC,100:F5F4ED&section=footer" />
+    <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=80&color=39C5BB&section=footer" />
   </picture>
 </p>
+
 <p align="right">
-  <a href="https://github.com/Sn0wo2/teal-ink-design"><sub>𝘿𝙚𝙨𝙞𝙜𝙣𝙚𝙙 𝙗𝙮</sub> <img src="https://raw.githubusercontent.com/Sn0wo2/teal-ink/main/examples/showcase/public/brand/logo-horizontal-en.svg" alt="teal-ink" width="90" align="middle" /></a>
+  <a href="https://github.com/Sn0wo2/teal-ink"><sub>𝘿𝙚𝙨𝙞𝙜𝙣𝙚𝙙 𝙗𝙮</sub> <picture><img src="https://raw.githubusercontent.com/Sn0wo2/teal-ink/main/examples/showcase/public/brand/logo-horizontal-en.svg" alt="teal-ink" width="90" align="middle" /></picture></a>
 </p>
