@@ -23,6 +23,7 @@ jobs:
         env:
           AFDIAN_USER_ID: ${{ secrets.AFDIAN_USER_ID }}
           AFDIAN_API_TOKEN: ${{ secrets.AFDIAN_API_TOKEN }}
+          AFDIAN_FONT_FAMILY: "Noto Serif SC:wght@400"
           AFDIAN_OUTPUT: "./dist/afdian-sponsor.svg"
 
       - name: Push afdian-sponsor-svg to the out/sponsor branch
